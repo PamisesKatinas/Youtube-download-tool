@@ -18,7 +18,7 @@ No administrator rights are needed. The installer adds:
 
 Tip: "Use Firefox cookies" helps with age-restricted videos. If you get a cookies error, close Firefox or untick it.
 
-## Update
+## Update (currently not working)  
 **When downloads suddenly stop working** (YouTube changes often):
 - Start menu → YouTube Downloader → **Update download engine**. A black window opens briefly and updates it.
 - If that shows an error, install the newest Setup file instead (below).
